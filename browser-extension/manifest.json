@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "闲鱼本地 Cookie 同步",
+  "version": "0.2.1",
+  "description": "将当前浏览器已登录的闲鱼会话同步到本机管理服务。",
+  "permissions": ["cookies", "storage", "alarms"],
+  "host_permissions": ["https://*.goofish.com/*", "http://127.0.0.1/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_popup": "popup.html"}
+}

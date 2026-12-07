@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>闲鱼 Cookie 同步</title>
+<style>body{width:310px;padding:18px;font:14px/1.7 system-ui;color:#222}h2{font-size:18px}input[type=password]{box-sizing:border-box;width:100%;padding:8px}button{padding:8px 12px;margin:10px 4px 0 0;cursor:pointer}#status{white-space:pre-wrap;color:#555}small{color:#666}</style>
+<h2>闲鱼 Cookie 同步</h2><p>使用这个浏览器的闲鱼登录状态，无需再次扫码。</p>
+<label>后台生成的配对码<input id="key" type="password" autocomplete="off" placeholder="粘贴配对码"></label>
+<button id="pair">保存配对</button><button id="sync">立即同步</button>
+<p><label><input type="checkbox" id="auto"> 自动同步及过期自动打开闲鱼恢复</label></p>
+<button id="disconnect">断开配对</button><p id="status" role="status"></p>
+<small>只读取闲鱼 Cookie，发送至本机 127.0.0.1:8090。扩展不保存 Cookie 副本。</small>
+<script src="popup.js"></script></html>

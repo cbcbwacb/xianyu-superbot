@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>浏览器 Cookie 同步</title>
+<style>body{max-width:650px;margin:60px auto;padding:0 24px;font:16px/1.8 system-ui;color:#222}h1{font-size:28px}button,select,input{font:inherit;padding:8px;margin:5px 0}input{width:100%;box-sizing:border-box}button{cursor:pointer}#status{white-space:pre-wrap}small{color:#666}</style>
+<h1>使用日常浏览器的闲鱼登录状态</h1>
+<p>在已登录闲鱼的 Chrome 中安装本项目的 Cookie 同步扩展。配对后即可直接同步，无需再打开独立登录窗口。</p>
+<ol><li>Chrome 打开扩展管理页，启用开发者模式，选择“加载已解压的扩展程序”。</li><li>选择本项目的 <code>browser-extension</code> 文件夹。</li><li>在下方选择账号并生成配对码，粘贴到扩展中，点击“立即同步”。</li></ol>
+<label>同步到账号 <select id="account"></select></label><br>
+<button id="pair">生成配对码</button> <button id="revoke">撤销该账号的扩展授权</button>
+<input id="code" readonly type="password" placeholder="配对码会显示在这里"><button id="copy">复制配对码</button>
+<p id="status" role="status"></p><small>配对码有效期 30 天，只能更新所选账号的闲鱼会话。生成新码后旧码失效。不要分享配对码。扩展只向本机服务发送闲鱼 Cookie。</small>
+<p><a href="/admin">返回账号管理</a></p><script src="/static/js/browser-sync.js"></script></html>

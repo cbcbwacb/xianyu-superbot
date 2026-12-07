@@ -1,0 +1,57 @@
+{
+  "success": true,
+  "elapsed_seconds": 0.792,
+  "trace": [
+    {
+      "stage": "loginuser",
+      "http_status": 200,
+      "result_codes": [
+        "FAIL_SYS_SESSION_EXPIRED"
+      ],
+      "login_success": null
+    },
+    {
+      "stage": "passport",
+      "http_status": 200,
+      "result_codes": [],
+      "login_success": true
+    },
+    {
+      "stage": "loginuser",
+      "http_status": 200,
+      "result_codes": [
+        "SUCCESS"
+      ],
+      "login_success": null
+    }
+  ],
+  "canonical_cookie2_restored": true,
+  "snapshot_version": 2,
+  "existing_message_token_preserved": true,
+  "failure_notifications": 0,
+  "failure_risk_logs": 0,
+  "renewal_status": "success",
+  "checked_at": "2026-10-02T18:47:33.622961+08:00",
+  "tests_passed": 203,
+  "source_sha256": {
+    "utils/auth_runtime.py": "691b70ce3bdfd03b7ee417228c7b022e8902dfd063116d7da959457c38c9e3fa",
+    "XianyuAutoAsync.py": "e40a44e81336ad8af48d45de24e11697d00d867fd7bd2f7123d269b112fd67fc",
+    "reply_server.py": "bec7b578bdc1f586c02cfc1060533a588e269e9c3943ebc40e02220369afe090"
+  },
+  "deployment": {
+    "checked_at": "2026-10-02T18:49:37.217891+08:00",
+    "pid": 28421,
+    "production_keepalive_success": true,
+    "renewal_fields_loaded": true,
+    "runtime": {
+      "connection_state": "connected",
+      "ws_ready": true,
+      "session_ready": true,
+      "has_current_token": true,
+      "session_keepalive_status": "success",
+      "token_refresh_status": "success",
+      "last_heartbeat_age_seconds": 13,
+      "last_sync_package_age_seconds": 118
+    }
+  }
+}
